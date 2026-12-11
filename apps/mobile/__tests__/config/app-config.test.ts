@@ -67,8 +67,8 @@ describe('app.json configuration', () => {
     });
 
     it('has explicit permissions for camera and media', () => {
-      expect(expo.android.permissions).toContain('CAMERA');
-      expect(expo.android.permissions).toContain('READ_MEDIA_IMAGES');
+      expect(expo.android.permissions).toContain('android.permission.CAMERA');
+      expect(expo.android.permissions).toContain('android.permission.READ_MEDIA_IMAGES');
     });
 
     describe('adaptive icon', () => {

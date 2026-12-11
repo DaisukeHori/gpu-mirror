@@ -38,6 +38,7 @@ function routePathFromFile(filePath: string): string {
 
 const EXPECTED_ROUTES: Record<string, string[]> = {
   '/api/health': ['GET'],
+  '/api/admin/usage': ['GET'],
   '/api/colors': ['GET'],
   '/api/sessions': ['GET', 'POST'],
   '/api/sessions/:id': ['GET', 'PATCH'],
